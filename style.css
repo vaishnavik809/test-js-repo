@@ -1,4 +1,4 @@
-/* *{
+ *{
     margin:0;
     padding:0;
     font-family:'popins',sans-serif;
@@ -46,9 +46,9 @@ form input.equal{
 
 form input.opeator{
  color:#33ffd8;
-} */
+} 
 
-*{
+/**{
     margin: 0;
     padding: 0;
     font-family:sans-serif;
@@ -64,4 +64,4 @@ justify-content:center;
 align-items:center;
 flex-direction: column;
 
-}
+}*/
